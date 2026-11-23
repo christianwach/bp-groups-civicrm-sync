@@ -320,7 +320,7 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Meta {
 				$group['parents'] = explode( ',', $group['parents'] );
 				array_walk(
 					$group['parents'],
-					function( &$item ) {
+					function ( &$item ) {
 						$item = (int) trim( $item );
 					}
 				);

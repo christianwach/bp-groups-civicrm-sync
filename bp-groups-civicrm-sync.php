@@ -351,7 +351,7 @@ class BP_Groups_CiviCRM_Sync {
 	public function action_links( $links, $file ) {
 
 		// Bail if not this plugin.
-		if ( plugin_basename( dirname( __FILE__ ) . '/bp-groups-civicrm-sync.php' ) !== $file ) {
+		if ( plugin_basename( BP_GROUPS_CIVICRM_SYNC_FILE ) !== $file ) {
 			return $links;
 		}
 

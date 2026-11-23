@@ -324,7 +324,7 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Nesting {
 		// Cast parent IDs as integers.
 		array_walk(
 			$parents,
-			function( &$item ) {
+			function ( &$item ) {
 				$item = (int) $item;
 			}
 		);

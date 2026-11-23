@@ -629,7 +629,7 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 			$classes[] = 'nav-tab-active';
 		}
 
-		echo sprintf(
+		printf(
 			'<a href="%1$s" class="%2$s">%3$s</a>',
 			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 			$this->page_url_get(),

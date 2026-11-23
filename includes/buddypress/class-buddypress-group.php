@@ -355,14 +355,14 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_Group {
 		/*
 		 * Possible parameters:
 		 *
-		 *	'group_id'
-		 *	'creator_id'
-		 *	'name'
-		 *	'description'
-		 *	'slug'
-		 *	'status'
-		 *	'enable_forum'
-		 *	'date_created'
+		 *  'group_id'
+		 *  'creator_id'
+		 *  'name'
+		 *  'description'
+		 *  'slug'
+		 *  'status'
+		 *  'enable_forum'
+		 *  'date_created'
 		 *
 		 * @see groups_create_group()
 		 */
