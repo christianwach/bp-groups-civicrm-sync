@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_ACL {
 	 * Plugin object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_ACL {
 	 * CiviCRM object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;

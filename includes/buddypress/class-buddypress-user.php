@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_User {
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_User {
 	 * BuddyPress object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress
 	 */
 	public $bp;

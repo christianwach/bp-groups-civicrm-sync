@@ -23,7 +23,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Hook prefix common to all Settings Pages.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $hook_prefix_common = '';
@@ -32,7 +31,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Hook prefix.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $hook_prefix = '';
@@ -41,7 +39,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Hook priority.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $hook_priority = 15;
@@ -50,7 +47,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Plugin name.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $plugin_name = '';
@@ -59,7 +55,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Parent Page object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var object
 	 */
 	public $page_parent;
@@ -70,7 +65,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Either "civicrm_page_" or "admin_page_". Default "civicrm_page_".
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_context = 'civicrm_page_';
@@ -81,7 +75,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Either "settings" or "dashboard". Default "settings".
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_layout = 'settings';
@@ -90,7 +83,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page handle.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $page_handle = '';
@@ -99,7 +91,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page slug.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $page_slug = '';
@@ -108,7 +99,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page title.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_title = '';
@@ -117,7 +107,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page menu label.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_menu_label = '';
@@ -126,7 +115,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page help label.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_help_label = '';
@@ -135,7 +123,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page tab label.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $page_tab_label = '';
@@ -144,7 +131,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Settings Page "Submit" Metabox label.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $metabox_submit_title = '';
@@ -153,7 +139,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Absolute path to the plugin directory.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $path_plugin = '';
@@ -162,7 +147,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Relative path to the template directory.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $path_template = 'assets/templates/wordpress/settings/';
@@ -171,7 +155,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Relative path to the Page template directory.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $path_page = 'pages/';
@@ -180,7 +163,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Relative path to the Metabox template directory.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $path_metabox = 'metaboxes/';
@@ -189,7 +171,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * Relative path to the Help template directory.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $path_help = 'help/';
@@ -198,7 +179,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * The name of the form nonce element.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $form_nonce_field = 'settings_nonce';
@@ -207,7 +187,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * The name of the form nonce value.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $form_nonce_action = 'settings_action';
@@ -216,7 +195,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * The "name" and "id" of the form.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $form_id = 'settings_form';
@@ -225,7 +203,6 @@ abstract class BP_Groups_CiviCRM_Sync_Page_Settings_Base {
 	 * The "name" and "id" of the form's submit input element.
 	 *
 	 * @since 0.5.0
-	 * @access protected
 	 * @var string
 	 */
 	protected $form_submit_id = 'settings_submit';

@@ -28,7 +28,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * Plugin object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -37,7 +36,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM ACL object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_ACL
 	 */
 	public $acl;
@@ -46,7 +44,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM Contact object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Contact
 	 */
 	public $contact;
@@ -55,7 +52,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM Group utility object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Group
 	 */
 	public $group;
@@ -64,7 +60,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM Meta Group object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Group_Meta
 	 */
 	public $meta_group;
@@ -73,7 +68,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM Group Contact object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Group_Contact
 	 */
 	public $group_contact;
@@ -82,7 +76,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * CiviCRM Group Nesting object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Group_Nesting
 	 */
 	public $group_nesting;
@@ -93,7 +86,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM {
 	 * Placeholder. File exists but functionality is not implemented.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM_Group_Admin
 	 */
 	public $group_admin;

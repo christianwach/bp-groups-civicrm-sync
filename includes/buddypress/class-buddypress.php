@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress {
 	 * Plugin object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress {
 	 * Users utility object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress_User
 	 */
 	public $user;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress {
 	 * Groups utility object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress_Group
 	 */
 	public $group;
@@ -50,7 +47,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress {
 	 * Group Members utility object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress_Group_Member
 	 */
 	public $group_member;

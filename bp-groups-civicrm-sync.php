@@ -71,7 +71,6 @@ class BP_Groups_CiviCRM_Sync {
 	 *
 	 * @since 0.1
 	 * @since 0.4 Renamed.
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;
@@ -80,7 +79,6 @@ class BP_Groups_CiviCRM_Sync {
 	 * BuddyPress object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress
 	 */
 	public $bp;
@@ -89,7 +87,6 @@ class BP_Groups_CiviCRM_Sync {
 	 * Admin object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Admin
 	 */
 	public $admin;

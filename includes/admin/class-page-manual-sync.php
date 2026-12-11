@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_Page_Manual_Sync extends BP_Groups_CiviCRM_Sync_Pag
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_Page_Manual_Sync extends BP_Groups_CiviCRM_Sync_Pag
 	 * Admin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Admin
 	 */
 	public $admin;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_Page_Manual_Sync extends BP_Groups_CiviCRM_Sync_Pag
 	 * Submit IDs.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var array
 	 */
 	public $submit_ids = [];
@@ -50,7 +47,6 @@ class BP_Groups_CiviCRM_Sync_Page_Manual_Sync extends BP_Groups_CiviCRM_Sync_Pag
 	 * BuddyPress and CiviCRM Group counts.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var array
 	 */
 	public $counts = [

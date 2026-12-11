@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * Plugin object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * CiviCRM object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * BuddyPress object.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress
 	 */
 	public $bp;
@@ -50,7 +47,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * WordPress Schedule object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Schedule
 	 */
 	public $schedule;
@@ -59,7 +55,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * Plugin version.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var string
 	 */
 	public $plugin_version;
@@ -68,7 +63,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * Plugin settings.
 	 *
 	 * @since 0.1
-	 * @access public
 	 * @var array
 	 */
 	public $settings = [];
@@ -77,7 +71,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * Settings Page object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Page_Settings
 	 */
 	public $page_settings;
@@ -86,7 +79,6 @@ class BP_Groups_CiviCRM_Sync_Admin {
 	 * Manual Sync Page object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Page_Manual_Sync
 	 */
 	public $page_manual_sync;

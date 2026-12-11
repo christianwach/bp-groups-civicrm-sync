@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Meta {
 	 * Plugin object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Meta {
 	 * CiviCRM object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Meta {
 	 * Meta Group "Sync name" for Group "source" field.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var string
 	 */
 	public $sync_name = 'bp-groups-civicrm-sync';

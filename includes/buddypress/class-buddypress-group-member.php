@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_Group_Member {
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_Group_Member {
 	 * BuddyPress object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_BuddyPress
 	 */
 	public $bp;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_BuddyPress_Group_Member {
 	 * Store for bridging data between pre and post callbacks.
 	 *
 	 * @since 0.5.3
-	 * @access private
 	 * @var array
 	 */
 	public $bridging_array = [];

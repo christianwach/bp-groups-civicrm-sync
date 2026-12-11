@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Admin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Admin
 	 */
 	public $admin;
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Form Parent Group input element ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $form_parent_group_id = 'parent_id';
@@ -50,7 +47,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Form interval ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $form_interval_id = 'interval_id';
@@ -59,7 +55,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Form sync direction ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $form_direction_id = 'direction_id';
@@ -68,7 +63,6 @@ class BP_Groups_CiviCRM_Sync_Page_Settings extends BP_Groups_CiviCRM_Sync_Page_S
 	 * Form batch ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $form_batch_id = 'batch_id';

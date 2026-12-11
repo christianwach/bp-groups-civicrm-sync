@@ -25,7 +25,6 @@ class BP_Groups_CiviCRM_Sync_Schedule {
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var object
 	 */
 	public $plugin;
@@ -34,7 +33,6 @@ class BP_Groups_CiviCRM_Sync_Schedule {
 	 * Admin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Admin
 	 */
 	public $admin;
@@ -43,7 +41,6 @@ class BP_Groups_CiviCRM_Sync_Schedule {
 	 * Hook name.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $hook = 'bpgcs_refresh';

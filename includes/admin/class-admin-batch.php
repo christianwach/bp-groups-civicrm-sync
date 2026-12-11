@@ -25,7 +25,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Batch {
 	 * Batch identifier.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $identifier = '';
@@ -34,7 +33,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Batch {
 	 * Batch option name.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	private $option_name = '';
@@ -43,7 +41,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Batch {
 	 * Batch option suffix.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	private $option_suffix = '_batch_offset';
@@ -52,7 +49,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Batch {
 	 * Current stepper object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_Admin_Stepper
 	 */
 	public $stepper;

@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Stepper {
 	 * Stepper identifier.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $identifier = '';
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Stepper {
 	 * Stepper option name.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	private $option_name = '';
@@ -41,7 +39,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Stepper {
 	 * Stepper option suffix.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	private $option_suffix = '_stepper_offset';
@@ -50,7 +47,6 @@ class BP_Groups_CiviCRM_Sync_Admin_Stepper {
 	 * How many items to process per step.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var array
 	 */
 	private $step_count = 25;

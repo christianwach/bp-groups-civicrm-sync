@@ -26,7 +26,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Admin {
 	 * Plugin object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -35,7 +34,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group_Admin {
 	 * CiviCRM object.
 	 *
 	 * @since 0.4
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;

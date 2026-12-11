@@ -23,7 +23,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group {
 	 * Plugin object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync
 	 */
 	public $plugin;
@@ -32,7 +31,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group {
 	 * CiviCRM object.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var BP_Groups_CiviCRM_Sync_CiviCRM
 	 */
 	public $civicrm;
@@ -45,7 +43,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group {
 	 * is the BuddyPress Group ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $source_member = 'BP Sync Group';
@@ -58,7 +55,6 @@ class BP_Groups_CiviCRM_Sync_CiviCRM_Group {
 	 * the BuddyPress Group ID.
 	 *
 	 * @since 0.5.0
-	 * @access public
 	 * @var string
 	 */
 	public $source_acl = 'BP Sync Group ACL';
