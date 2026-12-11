@@ -9,6 +9,10 @@
 	<arg name="extensions" value="php" />
 	<file>.</file>
 
+	<!-- Check for PHP cross-version compatibility. -->
+	<config name="testVersion" value="8.2-" />
+	<rule ref="PHPCompatibilityWP" />
+
 	<rule ref="WordPress">
 
 		<!-- Allow slash-delimited hooks. -->
@@ -30,6 +34,9 @@
 		<exclude name="Universal.Files.SeparateFunctionsFromOO.Mixed" />
 		<exclude name="Universal.ControlStructures.DisallowLonelyIf.Found" />
 
+		<!-- Allow PHP 8.6 trim characters. -->
+		<exclude name="PHPCompatibility.ParameterValues.NewTrimCharactersDefault.NotSet" />
+
 	</rule>
 
 	<rule ref="WordPress.WP.I18n">
@@ -47,10 +54,11 @@
 	<!-- Nesting levels. -->
 	<rule ref="Generic.Metrics.NestingLevel">
 		<properties>
-			<property name="absoluteNestingLevel" value="5" />
+			<!-- Warning level. -->
+            <property name="nestingLevel" value="5"/>
+			<!-- Error level. -->
+			<property name="absoluteNestingLevel" value="6" />
 		</properties>
 	</rule>
-
-	<exclude-pattern>assets/civicrm/*</exclude-pattern>
 
 </ruleset>
