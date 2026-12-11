@@ -44,6 +44,14 @@ This plugin is in active development. For feature requests and bug reports (or i
 
 == Changelog ==
 
+= 0.5.6 =
+
+* Mainteance release
+
+= 0.5.5 =
+
+* Mainteance release
+
 = 0.5.4 =
 
 * Fixes PHP warning
