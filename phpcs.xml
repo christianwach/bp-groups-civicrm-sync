@@ -39,9 +39,12 @@
 
 	</rule>
 
+	<!-- WordPress text domain. -->
 	<rule ref="WordPress.WP.I18n">
 		<properties>
-			<property name="text_domain" value="bp-groups-civicrm-sync" />
+			<property name="text_domain" type="array">
+				<element value="bp-groups-civicrm-sync" />
+			</property>
 		</properties>
 	</rule>
 
